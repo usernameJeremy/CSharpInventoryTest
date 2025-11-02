@@ -1,0 +1,28 @@
+   # Build results
+   [Bb]in/
+   [Oo]bj/
+   *.exe
+   *.dll
+   *.pdb
+
+   # User-specific files
+   *.user
+   *.suo
+   *.userosscache
+   *.sln.docstates
+
+   # Visual Studio Code workspace
+   .vscode/
+
+   # NuGet packages
+   *.nupkg
+   packages/
+
+   # Ignore .NET build output
+bin/
+obj/
+
+# Ignore Visual Studio temporary files
+.vs/
+*.suo
+*.user
